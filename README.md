@@ -1,6 +1,6 @@
 # Olá, eu sou o Filipe 👋
 
-Desenvolvedor do Paraná 🇧🇷, apaixonado por criar sistemas web e aprender sempre mais.
+Desenvolvedor do Paraná 🇧🇷, apaixonado por criar sistemas e aprender sempre mais.
 
 ## 🔧 Sobre mim
 - Desenvolvo aplicações web com HTML, CSS, JavaScript e apoio de IA (vibe coding)
